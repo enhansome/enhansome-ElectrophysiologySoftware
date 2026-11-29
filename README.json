@@ -18,7 +18,7 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-28T12:04:01Z",
-                "open_issues": 637,
+                "open_issues": 638,
                 "owner": "mne-tools",
                 "repo": "mne-python",
                 "stars": 3621,
@@ -151,7 +151,7 @@
                 "id": 218212111,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T10:41:07Z",
+                "last_commit": "2026-11-29T13:02:40Z",
                 "open_issues": 31,
                 "owner": "neuropsychology",
                 "repo": "NeuroKit",
@@ -204,7 +204,7 @@
                 "open_issues": 107,
                 "owner": "fieldtrip",
                 "repo": "fieldtrip",
-                "stars": 993,
+                "stars": 994,
                 "topics": [
                   "analysis",
                   "beamformer",
@@ -786,7 +786,7 @@
                 "open_issues": 37,
                 "owner": "aestrivex",
                 "repo": "bctpy",
-                "stars": 351,
+                "stars": 352,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:46:06.606Z"
@@ -949,7 +949,7 @@
                 "id": 977524685,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T00:56:04Z",
+                "last_commit": "2026-11-29T10:23:40Z",
                 "open_issues": 0,
                 "owner": "christianbrodbeck",
                 "repo": "Eelbrain",
@@ -1780,8 +1780,8 @@
                 "id": 1235740,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T11:27:23Z",
-                "open_issues": 285,
+                "last_commit": "2026-11-28T13:19:46Z",
+                "open_issues": 284,
                 "owner": "nilearn",
                 "repo": "nilearn",
                 "stars": 1462,
@@ -1945,7 +1945,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:17:38.476Z",
+    "last_updated": "2026-11-29T13:35:17.777Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of openly available software tools for (mostly human) electrophysiology. ",
