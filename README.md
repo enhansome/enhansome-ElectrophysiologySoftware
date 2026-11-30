@@ -32,7 +32,7 @@ The following are general purpose platforms, with functionality including: loadi
 `MNE` is a general purpose tool for processing, analyzing, and visualizing M/EEG data.
 
 [Home Page](https://martinos.org/mne/stable/index.html) -
-[Github](https://github.com/mne-tools/mne-python) ⭐ 3,621 | 🐛 638 | 🌐 Python | 📅 2026-11-28 -
+[Github](https://github.com/mne-tools/mne-python) ⭐ 3,622 | 🐛 639 | 🌐 Python | 📅 2026-11-30 -
 [Paper](https://doi.org/10.1016/j.neuroimage.2013.10.027)
 
 ### Neural Ensemble Tools
@@ -68,7 +68,7 @@ The following are general purpose platforms, with functionality including: loadi
 `NeuroKit2` is a tool for neurophysiological signal processing.
 
 [Home Page](https://neuropsychology.github.io/NeuroKit/) -
-[Github](https://github.com/neuropsychology/NeuroKit) ⭐ 2,441 | 🐛 31 | 🌐 Python | 📅 2026-11-29
+[Github](https://github.com/neuropsychology/NeuroKit) ⭐ 2,442 | 🐛 27 | 🌐 Python | 📅 2026-11-29
 
 ### FieldTrip
 
@@ -155,7 +155,7 @@ The `BBCI` tool is collection of tools for online and offline analyses for brain
 `EEGuana` is a package for working with EEG data.
 
 [Home Page](https://craddm.github.io/eegUtils/) -
-[Github](https://github.com/bnicenboim/eeguana/tree/master/R) ⭐ 29 | 🐛 37 | 🌐 HTML | 📅 2026-11-16
+[Github](https://github.com/bnicenboim/eeguana/tree/master/R) ⭐ 29 | 🐛 37 | 🌐 HTML | 📅 2026-11-30
 
 ### RAVE
 
@@ -257,7 +257,7 @@ Note that this is a re-implementation of the algorithm described in the paper.
 `Antropy` is a package for computing entropy and complexity measures on EEG data.
 
 [Homepage](https://raphaelvallat.com/antropy/build/html/index.html) -
-[Github](https://github.com/raphaelvallat/antropy) ⭐ 385 | 🐛 7 | 🌐 Python | 📅 2026-10-24
+[Github](https://github.com/raphaelvallat/antropy) ⭐ 386 | 🐛 7 | 🌐 Python | 📅 2026-10-24
 
 ### PTSA - Python Time Series Analysis
 
@@ -337,7 +337,7 @@ The `Brain Connectivity Toolbox` is a package for brain connectivity measures.
 `EELBrain` is a tool for statistical analysis of M/EEG data.
 
 [Home Page](https://eelbrain.readthedocs.io/en/stable/index.html) -
-[Github](https://github.com/christianbrodbeck/Eelbrain) ⭐ 1 | 🐛 0 | 📅 2026-11-29 -
+[Github](https://github.com/christianbrodbeck/Eelbrain) ⭐ 1 | 🐛 0 | 📅 2026-11-30 -
 [Paper](https://www.biorxiv.org/content/10.1101/2021.08.01.454687v1)
 
 ### YASA - Yet another spindle algorithm
@@ -542,7 +542,7 @@ The following are plugins, designed primary for use with one of the aforemention
 `MNE-BIDS` is a tool for creating [BIDS](https://bids.neuroimaging.io/) compatible datasets with MNE.
 
 [Home Page](https://mne.tools/mne-bids/) -
-[Github](https://github.com/mne-tools/mne-bids) ⭐ 183 | 🐛 100 | 🌐 Python | 📅 2026-11-24 -
+[Github](https://github.com/mne-tools/mne-bids) ⭐ 183 | 🐛 101 | 🌐 Python | 📅 2026-11-24 -
 [Paper](https://doi.org/10.21105/joss.01896)
 
 ### PyPREP
@@ -552,7 +552,7 @@ The following are plugins, designed primary for use with one of the aforemention
 `PrPREP` is an implementation of the 'Preprocessing Pipeline' (PREP) for EEG data, in Python and using MNE.
 
 [Homepage](https://pyprep.readthedocs.io/en/latest/) -
-[Github](https://github.com/sappelhoff/pyprep) ⭐ 184 | 🐛 14 | 🌐 Python | 📅 2026-11-23
+[Github](https://github.com/sappelhoff/pyprep) ⭐ 184 | 🐛 16 | 🌐 Python | 📅 2026-11-23
 
 ### PREP Pipeline
 
@@ -637,7 +637,7 @@ The following are broader purpose neuro-tools that could be used with electrophy
 `nibabel` is a tool for read/write access to common neuroimaging file formats.
 
 [Home Page](https://nipy.org/nibabel/) -
-[Github](https://github.com/nipy/nibabel) ⭐ 809 | 🐛 176 | 🌐 Python | 📅 2026-11-20
+[Github](https://github.com/nipy/nibabel) ⭐ 809 | 🐛 175 | 🌐 Python | 📅 2026-11-29
 
 ### nilearn
 
@@ -646,7 +646,7 @@ The following are broader purpose neuro-tools that could be used with electrophy
 `nilearn` is a tool for applying machine learning to neuroimaging data.
 
 [Home Page](https://nilearn.github.io/) -
-[Github](https://github.com/nilearn/nilearn) ⭐ 1,462 | 🐛 284 | 🌐 Python | 📅 2026-11-28
+[Github](https://github.com/nilearn/nilearn) ⭐ 1,461 | 🐛 280 | 🌐 Python | 📅 2026-11-30
 
 ### Visbrain
 
@@ -683,9 +683,9 @@ The following are broader purpose neuro-tools that could be used with electrophy
 `neuromaps` is a tool for comparing between brain maps.
 
 [Home Page](https://netneurolab.github.io/neuromaps/) -
-[Github](https://github.com/netneurolab/neuromaps) ⭐ 357 | 🐛 35 | 🌐 Python | 📅 2026-11-20 -
+[Github](https://github.com/netneurolab/neuromaps) ⭐ 357 | 🐛 36 | 🌐 Python | 📅 2026-11-20 -
 [Paper](https://www.biorxiv.org/content/10.1101/2022.01.06.475081v1)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
