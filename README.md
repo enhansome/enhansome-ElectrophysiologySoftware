@@ -32,7 +32,7 @@ The following are general purpose platforms, with functionality including: loadi
 `MNE` is a general purpose tool for processing, analyzing, and visualizing M/EEG data.
 
 [Home Page](https://martinos.org/mne/stable/index.html) -
-[Github](https://github.com/mne-tools/mne-python) ⭐ 3,622 | 🐛 639 | 🌐 Python | 📅 2026-11-30 -
+[Github](https://github.com/mne-tools/mne-python) ⭐ 3,622 | 🐛 626 | 🌐 Python | 📅 2026-12-01 -
 [Paper](https://doi.org/10.1016/j.neuroimage.2013.10.027)
 
 ### Neural Ensemble Tools
@@ -44,12 +44,12 @@ The following are general purpose platforms, with functionality including: loadi
 `neo` is a tool for representing electrophysiology data, and reading neurophysiological file formats.
 
 [Home Page](https://neo.readthedocs.io/en/latest/) -
-[Github](https://github.com/NeuralEnsemble/python-neo) ⭐ 367 | 🐛 203 | 🌐 Python | 📅 2026-11-27
+[Github](https://github.com/NeuralEnsemble/python-neo) ⭐ 367 | 🐛 204 | 🌐 Python | 📅 2026-11-27
 
 `elephant` is a tool for analyzing electrophysiological data.
 
 [Home Page](https://neuralensemble.org/elephant/) -
-[Github](https://github.com/NeuralEnsemble/elephant) ⭐ 249 | 🐛 56 | 🌐 Python | 📅 2026-11-17
+[Github](https://github.com/NeuralEnsemble/elephant) ⭐ 249 | 🐛 57 | 🌐 Python | 📅 2026-11-17
 
 ### Wonambi
 
@@ -68,7 +68,7 @@ The following are general purpose platforms, with functionality including: loadi
 `NeuroKit2` is a tool for neurophysiological signal processing.
 
 [Home Page](https://neuropsychology.github.io/NeuroKit/) -
-[Github](https://github.com/neuropsychology/NeuroKit) ⭐ 2,442 | 🐛 27 | 🌐 Python | 📅 2026-11-29
+[Github](https://github.com/neuropsychology/NeuroKit) ⭐ 2,445 | 🐛 27 | 🌐 Python | 📅 2026-11-29
 
 ### FieldTrip
 
@@ -89,7 +89,7 @@ The following are general purpose platforms, with functionality including: loadi
 `BrainStorm` is a general purpose tool for processing, analyzing and visualizing focused primarily on MEG data, with additional support for EEG & ECoG data.
 
 [Home Page](https://neuroimage.usc.edu/brainstorm/) -
-[Github](https://github.com/brainstorm-tools/brainstorm3) ⭐ 495 | 🐛 55 | 🌐 MATLAB | 📅 2026-11-27 -
+[Github](https://github.com/brainstorm-tools/brainstorm3) ⭐ 495 | 🐛 56 | 🌐 MATLAB | 📅 2026-11-30 -
 [Paper](https://doi.org/10.1155/2011/879716)
 
 ### EEGLab
@@ -136,7 +136,7 @@ The following are general purpose platforms, with functionality including: loadi
 
 The `BBCI` tool is collection of tools for online and offline analyses for brain-computer interface experiments.
 
-[Github](https://github.com/bbci/bbci_public) ⭐ 172 | 🐛 26 | 🌐 MATLAB | 📅 2020-04-07 -
+[Github](https://github.com/bbci/bbci_public) ⭐ 173 | 🐛 26 | 🌐 MATLAB | 📅 2020-04-07 -
 [Paper](https://doi.org/10.3389/fnins.2016.00530)
 
 ### EEGUtils
@@ -284,7 +284,7 @@ Note that this is a re-implementation of the algorithm described in the paper.
 `Spectral Connectivity` is a package for functional connectivity and coherence related measures.
 
 [Home Page](https://spectral-connectivity.readthedocs.io/en/latest/index.html) -
-[Github](https://github.com/Eden-Kramer-Lab/spectral_connectivity) ⭐ 137 | 🐛 5 | 🌐 Python | 📅 2026-11-27
+[Github](https://github.com/Eden-Kramer-Lab/spectral_connectivity) ⭐ 137 | 🐛 6 | 🌐 Python | 📅 2026-12-01
 
 ### Brain Connectivity Toolbox for Python
 
@@ -337,7 +337,7 @@ The `Brain Connectivity Toolbox` is a package for brain connectivity measures.
 `EELBrain` is a tool for statistical analysis of M/EEG data.
 
 [Home Page](https://eelbrain.readthedocs.io/en/stable/index.html) -
-[Github](https://github.com/christianbrodbeck/Eelbrain) ⭐ 1 | 🐛 0 | 📅 2026-11-30 -
+[Github](https://github.com/christianbrodbeck/Eelbrain) ⭐ 1 | 🐛 0 | 📅 2026-12-01 -
 [Paper](https://www.biorxiv.org/content/10.1101/2021.08.01.454687v1)
 
 ### YASA - Yet another spindle algorithm
@@ -507,7 +507,7 @@ The `MVGC` toolbox is designed to run Granger-causal analysis on multivariate ti
 `OpenMEEG` is a package for solving forward problems for EEG & MEG data.
 
 [Home Page](https://openmeeg.github.io) -
-[Github](https://github.com/openmeeg/openmeeg) ⭐ 89 | 🐛 55 | 🌐 C++ | 📅 2026-11-25 -
+[Github](https://github.com/openmeeg/openmeeg) ⭐ 89 | 🐛 55 | 🌐 C++ | 📅 2026-11-30 -
 [Paper](https://doi.org/10.1186/1475-925X-9-45)
 
 ### fast Continuous Wavelet Transform
@@ -542,7 +542,7 @@ The following are plugins, designed primary for use with one of the aforemention
 `MNE-BIDS` is a tool for creating [BIDS](https://bids.neuroimaging.io/) compatible datasets with MNE.
 
 [Home Page](https://mne.tools/mne-bids/) -
-[Github](https://github.com/mne-tools/mne-bids) ⭐ 183 | 🐛 101 | 🌐 Python | 📅 2026-11-24 -
+[Github](https://github.com/mne-tools/mne-bids) ⭐ 183 | 🐛 102 | 🌐 Python | 📅 2026-11-24 -
 [Paper](https://doi.org/10.21105/joss.01896)
 
 ### PyPREP
@@ -637,7 +637,7 @@ The following are broader purpose neuro-tools that could be used with electrophy
 `nibabel` is a tool for read/write access to common neuroimaging file formats.
 
 [Home Page](https://nipy.org/nibabel/) -
-[Github](https://github.com/nipy/nibabel) ⭐ 809 | 🐛 175 | 🌐 Python | 📅 2026-11-29
+[Github](https://github.com/nipy/nibabel) ⭐ 809 | 🐛 175 | 🌐 Python | 📅 2026-12-01
 
 ### nilearn
 
@@ -646,7 +646,7 @@ The following are broader purpose neuro-tools that could be used with electrophy
 `nilearn` is a tool for applying machine learning to neuroimaging data.
 
 [Home Page](https://nilearn.github.io/) -
-[Github](https://github.com/nilearn/nilearn) ⭐ 1,461 | 🐛 280 | 🌐 Python | 📅 2026-11-30
+[Github](https://github.com/nilearn/nilearn) ⭐ 1,462 | 🐛 281 | 🌐 Python | 📅 2026-12-01
 
 ### Visbrain
 
@@ -688,4 +688,4 @@ The following are broader purpose neuro-tools that could be used with electrophy
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
